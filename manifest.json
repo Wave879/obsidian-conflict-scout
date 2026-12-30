@@ -1,0 +1,9 @@
+{
+    "id":  "conflict-scout",
+    "name":  "Conflict Scout",
+    "version":  "0.1.0",
+    "minAppVersion":  "1.5.0",
+    "description":  "Find common sync-conflict note copies.",
+    "author":  "Wave879",
+    "isDesktopOnly":  false
+}
